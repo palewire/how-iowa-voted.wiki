@@ -1,1 +1,4 @@
-Welcome to the how-iowa-voted wiki!
+| Year |   |
+| ---- | - |
+| 2016 | ☐ |
+| 2012 | ☑️ |
